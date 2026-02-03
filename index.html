@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #panel-color{
+            height: 200px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Evento OnChange</h1>
+    <label for="lista-colores">Seleccione Color</label>
+    <select name="" onchange="cambiaColor()" id="lista-colores">
+    <option value="Azul">Azul</option>
+    <option value="Rojo">Rojo</option>
+    <option value="Amarillo">Amarillo</option>
+    </select>
+    <label for="">Nombre</label>
+    <input type="text" onblur="cambiaMayusculas()" name="nombre" id="nombre">
+
+     <label for="">Apellidos</label>
+    <input type="text" onblur="cambiaMayusculasApellidos()" name="apellidos" id="apellidos">
+    <div id="panel-color">
+
+
+    </div>
+    <script>
+        function cambiaMayusculas(){
+            document.getElementById("nombre").value = document.getElementById("nombre").value.toUpperCase();
+        }
+          function cambiaMayusculasApellidos(){
+            document.getElementById("apellidos").value = document.getElementById("apellidos").value.toUpperCase();
+        }
+        function cambiaColor(){
+            let = document.getElementById("panel-color");
+            let panel = document.getElementById("panel-color")
+            let colorSeleccionado = document.getElementById("lista-colores").value;
+            if (colorSeleccionado=="Azul"){
+                //actualizo el color el panel com el color seleccionado
+                panel.style.background = "blue"
+            }
+               if (colorSeleccionado=="Rojo"){
+                //actualizo el color el panel com el color seleccionado
+                panel.style.background = "red"
+            }
+               if (colorSeleccionado=="Amarillo"){
+                //actualizo el color el panel com el color seleccionado
+                panel.style.background = "yellow"
+            }
+        }
+    </script>
+</body>
+</html>
